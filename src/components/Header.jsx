@@ -6,7 +6,7 @@ export const Header = () => {
 
   return (
     <header className="app-header">
-      <h1>Book Quotes</h1>
+      <h1>Quotes 💭</h1>
       <div className="buttons-container">
         <div className="theme-buttons">
             <button 

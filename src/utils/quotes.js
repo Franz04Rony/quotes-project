@@ -29,7 +29,7 @@ export const quotes = [
     },
     {
       quote: "Aquella niña que conocí me llenaba de motivos para salir de la cama, pero también de contradicciones.",
-      author: "Anónima"
+      author: "Anónimo"
     },
     {
       quote: "Si nuestro presente se trata solo de lamentarnos, ¿Qué voy a extrañar del día de hoy, mañana?",
